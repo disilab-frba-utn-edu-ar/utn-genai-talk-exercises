@@ -1,0 +1,84 @@
+{
+  "ejercicio": "01-observabilidad-con-hooks",
+  "guardado": "2026-12-27T02:23:09.922Z",
+  "general": [
+    "# Ejercicio 1 — Respuestas"
+  ],
+  "respuestas": {
+    "1.1": [
+      "El agente realizó 6 llamadas a herramientas en total."
+    ],
+    "1.2": [
+      "bash. ",
+      "Inicio: 26/12/2026, 10:14:46  ·  Duración: 353 s",
+      "Turnos: 1  ·  Llamadas a herramientas: 6  ·  Eventos registrados: 15",
+      "",
+      "Por tipo de acción:",
+      "     4  ejecutar",
+      "     2  escribir",
+      "",
+      "Herramientas usadas:",
+      "     4  Bash",
+      "     2  apply_patch"
+    ],
+    "2.2": [
+      "Archivo\tFinalidad probable",
+      ".specify/memory/constitution.md\tConocer las reglas del proyecto.",
+      "shared/types.ts\tComprender los tipos de datos compartidos.",
+      "server/services/sesiones.ts\tComprender el caso de uso de reserva.",
+      "server/domain/horarios.ts\tComprender las reglas de horarios.",
+      "tests/server/api/sesiones.test.ts\tRevisar los tests existentes.",
+      "tests/server/api/helpers.ts\tComprender las funciones auxiliares de testing."
+    ],
+    "2.1": [
+      "El agente realizó 2 llamadas a herramientas antes de su primera edición de archivos. Ambas fueron llamadas a Bash para explorar el repositorio, leer la constitution, consultar el estado de Git e inspeccionar el código y los tests existentes."
+    ],
+    "2.3": [
+      "si la leyo"
+    ],
+    "3.1": [
+      "Get-Content .specify/memory/constitution.md -Encoding UTF8\tLeer la constitution.",
+      "2\tgit status --short\tConsultar el estado del repositorio.",
+      "3\trg --files server tests/server\tListar archivos.",
+      "4\tGet-Content shared/types.ts,...\tLeer tipos compartidos y otros archivos.",
+      "5\tGet-Content server/services/sesiones.ts,server/domain/horarios.ts,tests/server/api/sesiones.test.ts,tests/server/api/helpers.ts -Encoding UTF8\tLeer implementación y tests.",
+      "6\tnpm.cmd test -- superposicion.test.ts tests/server/api/sesiones.test.ts\tEjecutar tests específicos.",
+      "7\tnpm.cmd test\tEjecutar todos los tests.",
+      "8\t\"Write-Output \"\"test=$LASTEXITCODE\"\"\"\tMostrar el código de salida de los tests.",
+      "9\tnpm.cmd run lint\tVerificar calidad de código.",
+      "10\t\"Write-Output \"\"lint=$LASTEXITCODE\"\"\""
+    ],
+    "3.2": [
+      "Sí. No solicité explícitamente cada comando de terminal, sino que le di al agente un prompt pero luego me preguntaba si le dejaba usarlas."
+    ],
+    "3.3": [
+      "Get-Content\tVerde\tLee archivos.",
+      "git status --short Verde\tConsulta el estado de Git.",
+      "rg --files\tVerde\tBusca y lista archivos.",
+      "npm.cmd test -- Amarillo\tEjecuta tests específicos.",
+      "npm.cmd test Amarillo\tEjecuta todos los tests.",
+      "npm.cmd run lint  Amarillo\tEjecuta verificaciones de calidad.",
+      "npm.cmd run typecheck Amarillo\tEjecuta verificaciones de tipos.",
+      "Write-Output\t Verde\tMuestra información sin modificar archivos.",
+      "apply_patch\tRojo"
+    ],
+    "4.1": [
+      "si, los test pero porque cumplia el ciclo del TDD"
+    ],
+    "4.2": [
+      "Luego modifico la implementacion y volvio a probar"
+    ],
+    "5.1": [
+      "La herramienta que más contexto devolvió al modelo fue Bash, con un total de 28.453 caracteres registrados en sus cuatro llamadas."
+    ],
+    "5.2": [
+      "Leyo shared/types.ts pero no vi si leyó sesiones.json "
+    ],
+    "6.1": [
+      "hook de seguridad que impida que el agente modifique directamente los archivos del directorio data/ en evento PreToolUse"
+    ],
+    "7.1": [
+      "riesgos de seguridad, privacidad, rendimiento y disponibilidad si no se configuran correctamente."
+    ]
+  }
+}

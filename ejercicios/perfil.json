@@ -1,0 +1,18 @@
+{
+  "nombre": "Jesica",
+  "integrantes": [],
+  "modelo": "gpt-6",
+  "agente": "Codex",
+  "puntaje": null,
+  "comentario": "",
+  "ejercicios": {
+    "01-observabilidad-con-hooks": {
+      "modelo": "gpt-6",
+      "agente": "Codex cli",
+      "intervino": "",
+      "intervencion": "",
+      "feedback": ""
+    }
+  },
+  "guardado": "2026-12-27T02:23:08.493Z"
+}
