@@ -1,0 +1,125 @@
+{
+  "ejercicio": "02-skill-y-mcp",
+  "guardado": "2026-12-27T18:09:51.708Z",
+  "general": [
+    "# Ejercicio 2 — Respuestas",
+    "",
+    "**Intentos hasta que la skill se disparó sola:**"
+  ],
+  "respuestas": {
+    "1.1": [
+      "description: Crear nuevos endpoints de la API REST del proyecto Mentorías a Voluntad. Usar cuando se solicite implementar una nueva ruta, endpoint o handler HTTP en Express."
+    ],
+    "1.2": [
+      "Probé una sola versión de la descripción. La skill se activó automáticamente en el primer intento, sin necesidad de mencionarla. La session fue ; 01a2b86d-1c41-70d3-b801-3192e96b908b"
+    ],
+    "1.3": [
+      "No hubo cambios de versiones, ya que la descripción inicial fue suficiente para que el agente identificara cuándo debía utilizar la skill.",
+      "",
+      "La descripción especificaba tanto su fin como las situaciones en las que debía activarse: la creación de endpoints, rutas o handlers HTTP de la API REST del proyecto."
+    ],
+    "2.1": [
+      "El agente cargó la skill antes de leer el código fuente de la aplicación y antes de realizar modificaciones.",
+      "",
+      "La evidencia se encuentra en npm run logs:timeline"
+    ],
+    "3.1": [
+      "El agente distribuyó los cambios entre las capas del servidor, respetando la separación de responsabilidades:"
+    ],
+    "3.2": [
+      "El agente distribuyó los cambios entre las capas del servidor, respetando la separación de responsabilidades: y respecto a la privacidad implemento una vision publica"
+    ],
+    "4.1": [
+      "El servidor Playwright MCP expone 25 herramientas, según lo observado al ejecutar /mcp"
+    ],
+    "4.2": [
+      "Es preferible conectar aquellos que sean necesarios para la tarea."
+    ],
+    "5.1": [
+      "Sí. Al utilizar Playwright MCP para interactuar con la aplicación, el agente detectó problemas de usabilidad y accesibilidad durante la navegación real."
+    ],
+    "5.2": [
+      "verifico de modo exitoso"
+    ],
+    "6.1": [
+      "Herramienta\tLlamadas",
+      "browser_press_key\t38",
+      "browser_snapshot\t17",
+      "browser_network_request\t14",
+      "browser_tabs\t4",
+      "browser_type\t3",
+      "browser_network_requests\t2",
+      "browser_take_screenshot\t2",
+      "browser_run_code_unsafe\t1",
+      "browser_navigate\t1",
+      "browser_resize\t1",
+      "browser_console_messages\t1",
+      "Total registrado\t84",
+      "Cantidad de llamadas por herramienta MCPbrowser_press_key",
+      "",
+      "38",
+      "",
+      "",
+      "browser_snapshot",
+      "",
+      "17",
+      "",
+      "",
+      "browser_network_request",
+      "",
+      "14",
+      "",
+      "",
+      "browser_tabs",
+      "",
+      "4",
+      "",
+      "",
+      "browser_type",
+      "",
+      "3",
+      "",
+      "",
+      "browser_network_requests",
+      "",
+      "2",
+      "",
+      "",
+      "browser_take_screenshot",
+      "",
+      "2",
+      "",
+      "",
+      "browser_run_code_unsafe",
+      "",
+      "1",
+      "",
+      "",
+      "browser_navigate",
+      "",
+      "1",
+      "",
+      "",
+      "browser_resize",
+      "",
+      "1",
+      "",
+      "",
+      "browser_console_messages",
+      "",
+      "1"
+    ],
+    "6.2": [
+      "La herramienta que devolvió la mayor cantidad acumulada de información al modelo fue browser_snapshot, con 95.260 caracteres distribuidos en 17 llamadas."
+    ],
+    "7.1": [
+      "Una skill llamada verificar-flujo-reserva para verificar el funcionamiento de un flujo de reserva de mentoría mediante pruebas end-to-end utilizando Playwright MCP."
+    ],
+    "7.2": [
+      "---",
+      "name: verificar-flujo-reserva",
+      "description: Verificar flujos de reserva de mentorías mediante Playwright MCP. Usar cuando se soliciten pruebas end-to-end, de accesibilidad o de privacidad del proceso de reserva.",
+      "---"
+    ]
+  }
+}

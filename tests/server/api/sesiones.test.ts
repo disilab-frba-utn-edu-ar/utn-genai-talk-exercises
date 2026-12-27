@@ -52,6 +52,25 @@ describe("API · GET /api/sesiones", () => {
   })
 })
 
+describe("API · GET /api/sesiones/:id", () => {
+  it("devuelve solo la sesión solicitada sin datos de contacto", async () => {
+    const sesion = sesionDePrueba({ id: "adc78836-16fb-4990-822b-b493caa72de9" })
+    const { api } = crearAppDePrueba([sesionDePrueba(), sesion])
+    const res = await api.get(`/api/sesiones/${sesion.id}`)
+    expect(res.status).toBe(200)
+    expect(res.body).not.toHaveProperty("contactoNombre")
+    expect(res.body).not.toHaveProperty("contactoEmail")
+    expect({ ...res.body, contactoNombre: sesion.contactoNombre, contactoEmail: sesion.contactoEmail }).toEqual(sesion)
+  })
+
+  it.each(["a328371e-64c4-4e97-96cf-bb797ea1e453", "invalido"])("404 para el id %s", async (id) => {
+    const { api } = crearAppDePrueba([sesionDePrueba()])
+    const res = await api.get(`/api/sesiones/${id}`)
+    expect(res.status).toBe(404)
+    expect(res.body).toEqual({ error: "Sesión no encontrada" })
+  })
+})
+
 describe("API · POST /api/sesiones", () => {
   it("crea la sesión, calcula la hora de fin y la guarda", async () => {
     const { api, dataDir } = crearAppDePrueba()

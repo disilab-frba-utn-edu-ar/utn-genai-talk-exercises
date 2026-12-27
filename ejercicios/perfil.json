@@ -12,7 +12,14 @@
       "intervino": "",
       "intervencion": "",
       "feedback": ""
+    },
+    "02-skill-y-mcp": {
+      "modelo": "gpt-6",
+      "agente": "codex",
+      "intervino": "",
+      "intervencion": "",
+      "feedback": ""
     }
   },
-  "guardado": "2026-12-27T02:23:08.493Z"
+  "guardado": "2026-12-27T18:09:50.563Z"
 }
