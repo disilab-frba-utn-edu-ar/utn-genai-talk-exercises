@@ -34,6 +34,12 @@
             "command": "node \"$(git rev-parse --show-toplevel)/scripts/agent-logs/log-hook.mjs\" codex",
             "commandWindows": "node scripts/agent-logs/log-hook.mjs codex",
             "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "node \"$(git rev-parse --show-toplevel)/scripts/agent-logs/require-tasks.mjs\"",
+            "commandWindows": "node scripts/agent-logs/require-tasks.mjs",
+            "timeout": 10
           }
         ]
       }
